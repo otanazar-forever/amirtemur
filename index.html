@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amir Temur va jamoa</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            text-align: center;
+        }
+        .box-1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+        }
+        .box-1 img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #fff;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .box-1 img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.6);
+        }
+        .quote {
+            font-size: 44px;
+            font-weight: bold;
+            margin-top: 35px;
+            text-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+        }
+        .quote span {
+            color: #FFD700;
+        }
+        .names-box {
+            position: relative;
+            height: 60px;
+            margin-top: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .name {
+            position: absolute;
+            opacity: 0;
+            font-size: 28px;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 30px;
+            border-radius: 12px;
+            transition: opacity 1s ease-in-out;
+        }
+        .name.active {
+            opacity: 1;
+        }
+        .box-2 {
+            margin-top: 80px;
+        }
+        .box-2 a {
+            text-decoration: none;
+            background-color: #FFD700;
+            color: #1e3c72;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            transition: all 0.3s ease;
+        }
+        .box-2 a:hover {
+            background-color: #fff;
+            color: #2a5298;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h3>Amir Temur Jamoasi</h3>
+    </header>
+    <div class="box-1">
+        <img src="./amir.jpg" alt="Amir Temur rasmi">
+    </div>
+    <div class="quote">
+        <span>🛡️ “Dushmanga rahm qilgan, o‘z xalqiga zulm qiladi.”</span>
+    </div>
+    <div class="names-box">
+        <div class="name active">Omonboyev Otanazar</div>
+        <div class="name">Masharipov Jasurbek</div>
+        <div class="name">Matyaqubov Jo'rabek</div>
+        <div class="name">Yusupov Azizbek</div>
+        <div class="name">Ismailov Amirbek</div>
+    </div>
+    <div class="box-2">
+        <a href="./index2.html">Keyingi sahifaga o‘tish →</a>
+    </div>
+    <script>
+        const names = document.querySelectorAll('.name');
+        let currentIndex = 0;
+
+        setInterval(() => {
+            names[currentIndex].classList.remove('active');
+            currentIndex = (currentIndex + 1) % names.length;
+            names[currentIndex].classList.add('active');
+        }, 2500);
+    </script>
+</body>
+</html>

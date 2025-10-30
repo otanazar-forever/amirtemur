@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amir Temur Asarlari</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            padding: 50px 20px 20px 20px;
+            text-align: center;
+        }
+        .yar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .lar1 {
+            background: #fff;
+            border-radius: 12px;
+            padding: 25px;
+            max-width: 400px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .lar1:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        h3 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 1em;
+        }
+        .navigation {
+            text-align: center;
+            margin: 50px 0;
+        }
+        .navigation a {
+            display: inline-block;
+            margin: 0 15px;
+            padding: 12px 25px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.3s, color 0.3s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .navigation a.next {
+            background-color: #FFD700;
+            color: #000;
+        }
+        .navigation a.next:hover {
+            background-color: #e6c200;
+            transform: scale(1.05);
+        }
+        .navigation a.back {
+            background-color: #1e3c72;
+            color: #fff;
+            border: 2px solid #FFD700;
+        }
+        .navigation a.back:hover {
+            background-color: #2a5298;
+            transform: scale(1.05);
+        }
+        @media (max-width: 900px) {
+            .yar {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="yar">
+            <div class="lar1">
+                <h3>Zafarnoma</h3>
+                <p>"Zafarnoma" – Sharafiddin Ali Yazdiy tomonidan yozilgan mashhur tarixiy asardir. Ushbu kitobda Amir
+                    Temurning hayoti, uning harbiy yurishlari, jang strategiyalari va davlat boshqaruvi tafsilotlari
+                    tasvirlangan. Zafarnoma Temurning yuksak siyosiy va harbiy mahoratini, shuningdek, o‘sha davr
+                    jamiyati va siyosiy vaziyatini o‘quvchiga yetkazadi.</p>
+            </div>
+            <div class="lar1">
+                <h3>Muntakhab al-tawarikh</h3>
+                <p>"Muntakhab al-tawarikh" va boshqa tarixiy manbalar ham Temur va uning sulolasi haqida qimmatli
+                    ma’lumot beradi. Ushbu manbalar orqali Temurning shaxsiyati, hukmronlik siyosati va O‘rta Osiyo
+                    tarixidagi o‘rni haqida tasavvur hosil qilish mumkin. Shu manbalar tarixchilar uchun Temur davri va
+                    uning merosi haqida asosiy ma’lumotlarni taqdim etadi.</p>
+            </div>
+        </div>
+    </header>
+    <section class="navigation">
+        <a href="index2.html" class="back">Orqaga</a>
+    </section>
+</body>
+</html>
